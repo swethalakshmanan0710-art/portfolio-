@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Swetha's Task Management App</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f6f9;
+      color: #333;
+    }
+
+    header {
+      background: #4a90e2;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 1rem;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      margin-top: 0;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      margin-bottom: 1rem;
+    }
+
+    input, button {
+      padding: 0.7rem;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1rem;
+    }
+
+    button {
+      background: #4a90e2;
+      color: white;
+      cursor: pointer;
+      border: none;
+    }
+
+    button:hover {
+      background: #357ab8;
+    }
+
+    .task-list {
+      list-style: none;
+      padding: 0;
+    }
+
+    .task-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #f9f9f9;
+      padding: 0.7rem;
+      margin-bottom: 0.5rem;
+      border-radius: 5px;
+    }
+
+    .task-item span {
+      flex: 1;
+    }
+
+    .task-actions button {
+      margin-left: 0.5rem;
+      background: #e74c3c;
+    }
+
+    .task-actions button.edit {
+      background: #2ecc71;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        margin: 1rem;
+        padding: 0.5rem;
+      }
+      .task-item {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .task-actions {
+        margin-top: 0.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Swetha's Task Management App</h1>
+  </header>
+
+  <div class="container">
+    <!-- Authentication -->
+    <section id="auth">
+      <h2>Login</h2>
+      <form>
+        <input type="text" placeholder="Username" required>
+        <input type="password" placeholder="Password" required>
+        <button type="submit">Login</button>
+      </form>
+    </section>
+
+    <!-- Task CRUD -->
+    <section id="tasks">
+      <h2>Swetha's Tasks</h2>
+      <form>
+        <input type="text" placeholder="Enter new task..." required>
+        <button type="submit">Add Task</button>
+      </form>
+
+      <ul class="task-list">
+        <li class="task-item">
+          <span>Finish project report</span>
+          <div class="task-actions">
+            <button class="edit">Edit</button>
+            <button>Delete</button>
+          </div>
+        </li>
+        <li class="task-item">
+          <span>Prepare for meeting</span>
+          <div class="task-actions">
+            <button class="edit">Edit</button>
+            <button>Delete</button>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>
